@@ -1,0 +1,27 @@
+# Simulation & Waveform artifacts
+*.vvp
+*.vcd
+*.wlf
+*.wdb
+*.log
+*.jou
+*.pb
+*.str
+transcript
+work/
+xsim.dir/
+
+# Xilinx Vivado build & project artifacts
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.Xil/
+vivado*.backup.log
+vivado*.backup.jou
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
